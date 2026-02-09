@@ -1,0 +1,1 @@
+Put the file "http_check.lua" into your Servers autorun directory: "YOUR_SERVER\garrysmod\lua\autorun\server"
